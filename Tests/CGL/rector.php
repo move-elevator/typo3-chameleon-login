@@ -42,6 +42,10 @@ return RectorConfig::configure()
             'ClassAliasMap.php',
         ],
         GeneralUtilityMakeInstanceToConstructorPropertyRector::class,
+        // The TYPO3 v13 implementations deliberately use the pre-v14 core API.
+        // They are only registered when running on v13, see Configuration/Services.php.
+        $rootPath.'/Classes/Resource/Typo3V13',
+        $rootPath.'/Classes/Upgrades/Typo3V13',
         // `#[\Override]` may only target properties as of PHP 8.5, while this
         // package still supports 8.4 — there the attribute is a fatal error.
         // Drop this entry once the PHP requirement moves past 8.4.
