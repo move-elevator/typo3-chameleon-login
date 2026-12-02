@@ -7,6 +7,13 @@ on:
 jobs:
   tests:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        typo3-version:
+          - '^13.4'
+          - '^14.3'
+    name: Tests (TYPO3 ${{ matrix.typo3-version }})
     steps:
       - uses: actions/checkout@v7
 
@@ -18,8 +25,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Require TYPO3 ${{ matrix.typo3-version }}
+        run: |
+          composer require --no-update --no-interaction \
+            typo3/cms-backend:"${{ matrix.typo3-version }}" \
+            typo3/cms-core:"${{ matrix.typo3-version }}" \
+            typo3/cms-install:"${{ matrix.typo3-version }}"
+          composer require --dev --no-update --no-interaction \
+            typo3/cms-base-distribution:"${{ matrix.typo3-version }}" \
+            typo3/cms-lowlevel:"${{ matrix.typo3-version }}"
+
       - name: Install Composer dependencies
         uses: ramsey/composer-install@v4
+        with:
+          dependency-versions: highest
 
       - name: Run unit tests
         run: composer test
