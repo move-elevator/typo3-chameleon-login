@@ -56,7 +56,7 @@ final readonly class SeasonModuleController
                 'returnUrl' => (string) $this->uriBuilder->buildUriFromRoute(self::MODULE),
             ]))
             ->setShowLabelText(true)
-            ->setTitle($this->getLanguageService()->sL('typo3_chameleon_login.module:season.new'))
+            ->setTitle($this->getLanguageService()->sL('LLL:EXT:typo3_chameleon_login/Resources/Private/Language/module.xlf:season.new'))
             ->setIcon($this->iconFactory->getIcon('actions-plus', IconSize::SMALL));
         $view->getDocHeaderComponent()->getButtonBar()->addButton($button);
     }

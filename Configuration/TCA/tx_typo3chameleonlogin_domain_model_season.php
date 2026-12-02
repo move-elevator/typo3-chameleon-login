@@ -4,16 +4,18 @@ declare(strict_types=1);
 
 use TYPO3\CMS\Core\Resource\FileType;
 
+$ll = 'LLL:EXT:typo3_chameleon_login/Resources/Private/Language/locallang_db.xlf:';
+
 // Only the focus area is used: the login delivers the original file, so a crop is not applied.
 $backgroundImageChildTca = [
     'columns' => [
         'crop' => [
-            'label' => 'typo3_chameleon_login.db:season.image.focusArea',
-            'description' => 'typo3_chameleon_login.db:season.image.focusArea.description',
+            'label' => $ll.'season.image.focusArea',
+            'description' => $ll.'season.image.focusArea.description',
             'config' => [
                 'cropVariants' => [
                     'default' => [
-                        'title' => 'typo3_chameleon_login.db:season.image.focusArea',
+                        'title' => $ll.'season.image.focusArea',
                         'allowedAspectRatios' => [
                             'NaN' => [
                                 'title' => 'LLL:EXT:core/Resources/Private/Language/locallang_wizards.xlf:imwizard.ratio.free',
@@ -36,7 +38,7 @@ $backgroundImageChildTca = [
 
 return [
     'ctrl' => [
-        'title' => 'typo3_chameleon_login.db:season',
+        'title' => $ll.'season',
         'label' => 'title',
         'tstamp' => 'tstamp',
         'crdate' => 'crdate',
@@ -53,7 +55,7 @@ return [
     ],
     'columns' => [
         'title' => [
-            'label' => 'typo3_chameleon_login.db:season.title',
+            'label' => $ll.'season.title',
             'config' => [
                 'type' => 'input',
                 'size' => 40,
@@ -62,21 +64,21 @@ return [
             ],
         ],
         'background_type' => [
-            'label' => 'typo3_chameleon_login.db:season.backgroundType',
+            'label' => $ll.'season.backgroundType',
             'onChange' => 'reload',
             'config' => [
                 'type' => 'select',
                 'renderType' => 'selectSingle',
                 'items' => [
-                    ['label' => 'typo3_chameleon_login.db:season.backgroundType.image', 'value' => 'image'],
-                    ['label' => 'typo3_chameleon_login.db:season.backgroundType.gradient', 'value' => 'gradient'],
+                    ['label' => $ll.'season.backgroundType.image', 'value' => 'image'],
+                    ['label' => $ll.'season.backgroundType.gradient', 'value' => 'gradient'],
                 ],
                 'default' => 'image',
             ],
         ],
         'image' => [
-            'label' => 'typo3_chameleon_login.db:season.image',
-            'description' => 'typo3_chameleon_login.db:season.image.description',
+            'label' => $ll.'season.image',
+            'description' => $ll.'season.image.description',
             'displayCond' => 'FIELD:background_type:=:image',
             'config' => [
                 'type' => 'file',
@@ -86,7 +88,7 @@ return [
             ],
         ],
         'valid_from' => [
-            'label' => 'typo3_chameleon_login.db:season.validFrom',
+            'label' => $ll.'season.validFrom',
             'config' => [
                 'type' => 'datetime',
                 'format' => 'date',
@@ -95,7 +97,7 @@ return [
             ],
         ],
         'valid_until' => [
-            'label' => 'typo3_chameleon_login.db:season.validUntil',
+            'label' => $ll.'season.validUntil',
             'config' => [
                 'type' => 'datetime',
                 'format' => 'date',
@@ -104,8 +106,8 @@ return [
             ],
         ],
         'recurring' => [
-            'label' => 'typo3_chameleon_login.db:season.recurring',
-            'description' => 'typo3_chameleon_login.db:season.recurring.description',
+            'label' => $ll.'season.recurring',
+            'description' => $ll.'season.recurring.description',
             'config' => [
                 'type' => 'check',
                 'renderType' => 'checkboxToggle',
@@ -113,7 +115,7 @@ return [
             ],
         ],
         'priority' => [
-            'label' => 'typo3_chameleon_login.db:season.priority',
+            'label' => $ll.'season.priority',
             'config' => [
                 'type' => 'number',
                 'default' => 0,
@@ -121,8 +123,8 @@ return [
             ],
         ],
         'background_color' => [
-            'label' => 'typo3_chameleon_login.db:season.backgroundColor',
-            'description' => 'typo3_chameleon_login.db:season.backgroundColor.description',
+            'label' => $ll.'season.backgroundColor',
+            'description' => $ll.'season.backgroundColor.description',
             'config' => [
                 'type' => 'color',
                 'default' => '',
@@ -130,7 +132,7 @@ return [
             ],
         ],
         'gradient_color_1' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor1',
+            'label' => $ll.'season.gradientColor1',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -139,7 +141,7 @@ return [
             ],
         ],
         'gradient_color_2' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor2',
+            'label' => $ll.'season.gradientColor2',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -148,7 +150,7 @@ return [
             ],
         ],
         'gradient_color_3' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor3',
+            'label' => $ll.'season.gradientColor3',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -157,7 +159,7 @@ return [
             ],
         ],
         'gradient_color_4' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor4',
+            'label' => $ll.'season.gradientColor4',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -166,39 +168,39 @@ return [
             ],
         ],
         'gradient_speed' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientSpeed',
+            'label' => $ll.'season.gradientSpeed',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'select',
                 'renderType' => 'selectSingle',
                 'items' => [
-                    ['label' => 'typo3_chameleon_login.db:season.gradientSpeed.slow', 'value' => 'slow'],
-                    ['label' => 'typo3_chameleon_login.db:season.gradientSpeed.medium', 'value' => 'medium'],
-                    ['label' => 'typo3_chameleon_login.db:season.gradientSpeed.fast', 'value' => 'fast'],
+                    ['label' => $ll.'season.gradientSpeed.slow', 'value' => 'slow'],
+                    ['label' => $ll.'season.gradientSpeed.medium', 'value' => 'medium'],
+                    ['label' => $ll.'season.gradientSpeed.fast', 'value' => 'fast'],
                 ],
                 'default' => 'medium',
             ],
         ],
         'effect' => [
-            'label' => 'typo3_chameleon_login.db:season.effect',
-            'description' => 'typo3_chameleon_login.db:season.effect.description',
+            'label' => $ll.'season.effect',
+            'description' => $ll.'season.effect.description',
             'config' => [
                 'type' => 'select',
                 'renderType' => 'selectSingle',
                 'items' => [
-                    ['label' => 'typo3_chameleon_login.db:season.effect.none', 'value' => ''],
-                    ['label' => 'typo3_chameleon_login.db:season.effect.snow', 'value' => 'snow'],
-                    ['label' => 'typo3_chameleon_login.db:season.effect.leaves', 'value' => 'leaves'],
-                    ['label' => 'typo3_chameleon_login.db:season.effect.blossoms', 'value' => 'blossoms'],
-                    ['label' => 'typo3_chameleon_login.db:season.effect.confetti', 'value' => 'confetti'],
-                    ['label' => 'typo3_chameleon_login.db:season.effect.hearts', 'value' => 'hearts'],
+                    ['label' => $ll.'season.effect.none', 'value' => ''],
+                    ['label' => $ll.'season.effect.snow', 'value' => 'snow'],
+                    ['label' => $ll.'season.effect.leaves', 'value' => 'leaves'],
+                    ['label' => $ll.'season.effect.blossoms', 'value' => 'blossoms'],
+                    ['label' => $ll.'season.effect.confetti', 'value' => 'confetti'],
+                    ['label' => $ll.'season.effect.hearts', 'value' => 'hearts'],
                 ],
                 'default' => '',
             ],
         ],
         'logo' => [
-            'label' => 'typo3_chameleon_login.db:season.logo',
-            'description' => 'typo3_chameleon_login.db:season.logo.description',
+            'label' => $ll.'season.logo',
+            'description' => $ll.'season.logo.description',
             'config' => [
                 'type' => 'file',
                 'allowed' => 'svg,avif,webp',
@@ -212,7 +214,7 @@ return [
             ],
         ],
         'logo_alt' => [
-            'label' => 'typo3_chameleon_login.db:season.logoAlt',
+            'label' => $ll.'season.logoAlt',
             'config' => [
                 'type' => 'input',
                 'size' => 40,
@@ -220,8 +222,8 @@ return [
             ],
         ],
         'highlight_color' => [
-            'label' => 'typo3_chameleon_login.db:season.highlightColor',
-            'description' => 'typo3_chameleon_login.db:season.highlightColor.description',
+            'label' => $ll.'season.highlightColor',
+            'description' => $ll.'season.highlightColor.description',
             'config' => [
                 'type' => 'color',
                 'default' => '',
@@ -229,8 +231,8 @@ return [
             ],
         ],
         'footnote' => [
-            'label' => 'typo3_chameleon_login.db:season.footnote',
-            'description' => 'typo3_chameleon_login.db:season.footnote.description',
+            'label' => $ll.'season.footnote',
+            'description' => $ll.'season.footnote.description',
             'config' => [
                 'type' => 'input',
                 'size' => 40,
@@ -239,8 +241,8 @@ return [
             ],
         ],
         'image_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.imageDark',
-            'description' => 'typo3_chameleon_login.db:season.imageDark.description',
+            'label' => $ll.'season.imageDark',
+            'description' => $ll.'season.imageDark.description',
             'displayCond' => 'FIELD:background_type:=:image',
             'config' => [
                 'type' => 'file',
@@ -250,7 +252,7 @@ return [
             ],
         ],
         'gradient_color_1_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor1Dark',
+            'label' => $ll.'season.gradientColor1Dark',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -259,7 +261,7 @@ return [
             ],
         ],
         'gradient_color_2_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor2Dark',
+            'label' => $ll.'season.gradientColor2Dark',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -268,7 +270,7 @@ return [
             ],
         ],
         'gradient_color_3_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor3Dark',
+            'label' => $ll.'season.gradientColor3Dark',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -277,7 +279,7 @@ return [
             ],
         ],
         'gradient_color_4_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.gradientColor4Dark',
+            'label' => $ll.'season.gradientColor4Dark',
             'displayCond' => 'FIELD:background_type:=:gradient',
             'config' => [
                 'type' => 'color',
@@ -286,7 +288,7 @@ return [
             ],
         ],
         'background_color_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.backgroundColorDark',
+            'label' => $ll.'season.backgroundColorDark',
             'config' => [
                 'type' => 'color',
                 'default' => '',
@@ -294,7 +296,7 @@ return [
             ],
         ],
         'highlight_color_dark' => [
-            'label' => 'typo3_chameleon_login.db:season.highlightColorDark',
+            'label' => $ll.'season.highlightColorDark',
             'config' => [
                 'type' => 'color',
                 'default' => '',
@@ -302,7 +304,7 @@ return [
             ],
         ],
         'hidden' => [
-            'label' => 'typo3_chameleon_login.db:season.hidden',
+            'label' => $ll.'season.hidden',
             'config' => [
                 'type' => 'check',
                 'renderType' => 'checkboxToggle',
@@ -312,13 +314,13 @@ return [
     ],
     'types' => [
         '0' => [
-            'showitem' => '
-                --div--;typo3_chameleon_login.db:tab.general, title, priority,
-                --div--;typo3_chameleon_login.db:tab.appearance, --palette--;;background, image, image_dark, --palette--;;gradientColors, --palette--;;backgroundColor, effect,
-                --div--;typo3_chameleon_login.db:tab.branding, logo, logo_alt, --palette--;;highlightColor, footnote,
-                --div--;typo3_chameleon_login.db:tab.period, valid_from, valid_until, recurring,
-                --div--;typo3_chameleon_login.db:tab.access, hidden
-            ',
+            'showitem' => "
+                --div--;{$ll}tab.general, title, priority,
+                --div--;{$ll}tab.appearance, --palette--;;background, image, image_dark, --palette--;;gradientColors, --palette--;;backgroundColor, effect,
+                --div--;{$ll}tab.branding, logo, logo_alt, --palette--;;highlightColor, footnote,
+                --div--;{$ll}tab.period, valid_from, valid_until, recurring,
+                --div--;{$ll}tab.access, hidden
+            ",
         ],
     ],
     'palettes' => [
