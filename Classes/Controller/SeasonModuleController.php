@@ -9,10 +9,11 @@ use MoveElevator\Typo3ChameleonLogin\Season\{SeasonRepository, SeasonStatusResol
 use Psr\Http\Message\{ResponseInterface, ServerRequestInterface};
 use TYPO3\CMS\Backend\Attribute\AsController;
 use TYPO3\CMS\Backend\Routing\UriBuilder;
-use TYPO3\CMS\Backend\Template\Components\ComponentFactory;
+use TYPO3\CMS\Backend\Template\Components\Buttons\LinkButton;
 use TYPO3\CMS\Backend\Template\{ModuleTemplate, ModuleTemplateFactory};
 use TYPO3\CMS\Core\Imaging\{IconFactory, IconSize};
 use TYPO3\CMS\Core\Localization\LanguageService;
+use TYPO3\CMS\Core\Utility\GeneralUtility;
 
 use function array_map;
 
@@ -23,7 +24,6 @@ final readonly class SeasonModuleController
 
     public function __construct(
         private ModuleTemplateFactory $moduleTemplateFactory,
-        private ComponentFactory $componentFactory,
         private UriBuilder $uriBuilder,
         private IconFactory $iconFactory,
         private SeasonRepository $seasonRepository,
@@ -49,7 +49,7 @@ final readonly class SeasonModuleController
 
     private function addNewSeasonButton(ModuleTemplate $view): void
     {
-        $button = $this->componentFactory->createLinkButton()
+        $button = GeneralUtility::makeInstance(LinkButton::class)
             ->setHref((string) $this->uriBuilder->buildUriFromRoute('record_edit', [
                 'edit' => [SeasonRepository::TABLE => [0 => 'new']],
                 'module' => self::MODULE,
