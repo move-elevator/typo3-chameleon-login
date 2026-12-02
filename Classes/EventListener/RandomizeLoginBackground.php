@@ -4,15 +4,13 @@ declare(strict_types=1);
 
 namespace MoveElevator\Typo3ChameleonLogin\EventListener;
 
+use MoveElevator\Typo3ChameleonLogin\Resource\ImageUriResolverInterface;
 use MoveElevator\Typo3ChameleonLogin\Settings\ExtensionSettings;
 use MoveElevator\Typo3ChameleonLogin\Style\LoginStyles;
 use Psr\Http\Message\ServerRequestInterface;
 use TYPO3\CMS\Backend\LoginProvider\Event\ModifyPageLayoutOnLoginProviderSelectionEvent;
 use TYPO3\CMS\Core\Attribute\AsEventListener;
 use TYPO3\CMS\Core\Page\PageRenderer;
-use TYPO3\CMS\Core\SystemResource\Exception\SystemResourceException;
-use TYPO3\CMS\Core\SystemResource\Publishing\SystemResourcePublisherInterface;
-use TYPO3\CMS\Core\SystemResource\SystemResourceFactory;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 
 use function array_rand;
@@ -22,8 +20,7 @@ final readonly class RandomizeLoginBackground
 {
     public function __construct(
         private PageRenderer $pageRenderer,
-        private SystemResourceFactory $resourceFactory,
-        private SystemResourcePublisherInterface $resourcePublisher,
+        private ImageUriResolverInterface $imageUriResolver,
     ) {}
 
     /**
@@ -52,12 +49,8 @@ final readonly class RandomizeLoginBackground
     private function addBackgroundImage(string $name, array $images, ServerRequestInterface $request, bool $darkMode): void
     {
         $image = (array) $images[array_rand($images)];
-        try {
-            $uri = (string) $this->resourcePublisher->generateUri(
-                $this->resourceFactory->createPublicResource((string) ($image['url'] ?? '')),
-                $request,
-            );
-        } catch (SystemResourceException) {
+        $uri = $this->imageUriResolver->resolve((string) ($image['url'] ?? ''), $request);
+        if ('' === $uri) {
             return;
         }
 
