@@ -1,95 +1,68 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en" trgLang="de">
-	<file id="f1">
-		<unit id="title">
-			<segment>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" target-language="de" datatype="plaintext" original="EXT:typo3_chameleon_login/Resources/Private/Language/module.xlf" product-name="typo3_chameleon_login">
+		<header/>
+		<body>
+			<trans-unit id="title">
 				<source>Login seasons</source>
 				<target>Login-Saisons</target>
-			</segment>
-		</unit>
-		<unit id="short_description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="short_description">
 				<source>Manage seasonal designs of the backend login</source>
 				<target>Saisonale Designs des Backend-Logins verwalten</target>
-			</segment>
-		</unit>
-		<unit id="description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="description">
 				<source>Shows all login seasons with their period, priority and whether they are currently active on the login screen.</source>
 				<target>Zeigt alle Login-Saisons mit Zeitraum, Priorität und ob sie gerade auf dem Login angezeigt werden.</target>
-			</segment>
-		</unit>
-		<unit id="season.new">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.new">
 				<source>Create new season</source>
 				<target>Neue Saison anlegen</target>
-			</segment>
-		</unit>
-		<unit id="empty.title">
-			<segment>
+			</trans-unit>
+			<trans-unit id="empty.title">
 				<source>No seasons yet</source>
 				<target>Noch keine Saisons</target>
-			</segment>
-		</unit>
-		<unit id="empty.message">
-			<segment>
+			</trans-unit>
+			<trans-unit id="empty.message">
 				<source>Create a season to change the look of the backend login for a period of time.</source>
 				<target>Lege eine Saison an, um das Aussehen des Backend-Logins für einen Zeitraum zu ändern.</target>
-			</segment>
-		</unit>
-		<unit id="column.period">
-			<segment>
+			</trans-unit>
+			<trans-unit id="column.period">
 				<source>Period</source>
 				<target>Zeitraum</target>
-			</segment>
-		</unit>
-		<unit id="column.status">
-			<segment>
+			</trans-unit>
+			<trans-unit id="column.status">
 				<source>Status</source>
 				<target>Status</target>
-			</segment>
-		</unit>
-		<unit id="column.actions">
-			<segment>
+			</trans-unit>
+			<trans-unit id="column.actions">
 				<source>Actions</source>
 				<target>Aktionen</target>
-			</segment>
-		</unit>
-		<unit id="period.yearly">
-			<segment>
+			</trans-unit>
+			<trans-unit id="period.yearly">
 				<source>Yearly</source>
 				<target>Jährlich</target>
-			</segment>
-		</unit>
-		<unit id="status.active">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.active">
 				<source>Active</source>
 				<target>Aktiv</target>
-			</segment>
-		</unit>
-		<unit id="status.overridden">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.overridden">
 				<source>Overridden by higher priority</source>
 				<target>Durch höhere Priorität überlagert</target>
-			</segment>
-		</unit>
-		<unit id="status.upcoming">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.upcoming">
 				<source>Upcoming</source>
 				<target>Geplant</target>
-			</segment>
-		</unit>
-		<unit id="status.expired">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.expired">
 				<source>Expired</source>
 				<target>Abgelaufen</target>
-			</segment>
-		</unit>
-		<unit id="status.hidden">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.hidden">
 				<source>Disabled</source>
 				<target>Deaktiviert</target>
-			</segment>
-		</unit>
+			</trans-unit>
+		</body>
 	</file>
 </xliff>
