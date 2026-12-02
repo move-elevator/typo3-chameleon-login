@@ -14,3 +14,17 @@ parameters:
 	paths:
 		- ../../Classes
 		- ../../Configuration
+
+	# The TYPO3 v13 implementation uses the EXT:install API that v14 deprecated in
+	# favour of EXT:core. It is only registered when running on v13, see
+	# Configuration/Services.php.
+	ignoreErrors:
+		-
+			identifier: attribute.deprecated
+			path: ../../Classes/Upgrades/Typo3V13/SeasonRootLevelMigration.php
+		-
+			identifier: class.implementsDeprecatedInterface
+			path: ../../Classes/Upgrades/Typo3V13/SeasonRootLevelMigration.php
+		-
+			identifier: classConstant.deprecatedClass
+			path: ../../Classes/Upgrades/Typo3V13/SeasonRootLevelMigration.php
