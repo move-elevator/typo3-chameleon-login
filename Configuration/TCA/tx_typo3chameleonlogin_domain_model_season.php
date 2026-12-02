@@ -87,6 +87,16 @@ return [
                 'overrideChildTca' => $backgroundImageChildTca,
             ],
         ],
+        'background_cover' => [
+            'label' => $ll.'season.backgroundCover',
+            'description' => $ll.'season.backgroundCover.description',
+            'displayCond' => 'FIELD:background_type:=:image',
+            'config' => [
+                'type' => 'check',
+                'renderType' => 'checkboxToggle',
+                'default' => 0,
+            ],
+        ],
         'valid_from' => [
             'label' => $ll.'season.validFrom',
             'config' => [
@@ -325,7 +335,7 @@ return [
     ],
     'palettes' => [
         'background' => [
-            'showitem' => 'background_type, gradient_speed',
+            'showitem' => 'background_type, gradient_speed, background_cover',
         ],
         'gradientColors' => [
             'showitem' => '
