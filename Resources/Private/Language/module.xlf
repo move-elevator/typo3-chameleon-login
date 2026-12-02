@@ -1,80 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-	<file id="f1">
-		<unit id="title">
-			<segment>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:typo3_chameleon_login/Resources/Private/Language/module.xlf" product-name="typo3_chameleon_login">
+		<header/>
+		<body>
+			<trans-unit id="title">
 				<source>Login seasons</source>
-			</segment>
-		</unit>
-		<unit id="short_description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="short_description">
 				<source>Manage seasonal designs of the backend login</source>
-			</segment>
-		</unit>
-		<unit id="description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="description">
 				<source>Shows all login seasons with their period, priority and whether they are currently active on the login screen.</source>
-			</segment>
-		</unit>
-		<unit id="season.new">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.new">
 				<source>Create new season</source>
-			</segment>
-		</unit>
-		<unit id="empty.title">
-			<segment>
+			</trans-unit>
+			<trans-unit id="empty.title">
 				<source>No seasons yet</source>
-			</segment>
-		</unit>
-		<unit id="empty.message">
-			<segment>
+			</trans-unit>
+			<trans-unit id="empty.message">
 				<source>Create a season to change the look of the backend login for a period of time.</source>
-			</segment>
-		</unit>
-		<unit id="column.period">
-			<segment>
+			</trans-unit>
+			<trans-unit id="column.period">
 				<source>Period</source>
-			</segment>
-		</unit>
-		<unit id="column.status">
-			<segment>
+			</trans-unit>
+			<trans-unit id="column.status">
 				<source>Status</source>
-			</segment>
-		</unit>
-		<unit id="column.actions">
-			<segment>
+			</trans-unit>
+			<trans-unit id="column.actions">
 				<source>Actions</source>
-			</segment>
-		</unit>
-		<unit id="period.yearly">
-			<segment>
+			</trans-unit>
+			<trans-unit id="period.yearly">
 				<source>Yearly</source>
-			</segment>
-		</unit>
-		<unit id="status.active">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.active">
 				<source>Active</source>
-			</segment>
-		</unit>
-		<unit id="status.overridden">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.overridden">
 				<source>Overridden by higher priority</source>
-			</segment>
-		</unit>
-		<unit id="status.upcoming">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.upcoming">
 				<source>Upcoming</source>
-			</segment>
-		</unit>
-		<unit id="status.expired">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.expired">
 				<source>Expired</source>
-			</segment>
-		</unit>
-		<unit id="status.hidden">
-			<segment>
+			</trans-unit>
+			<trans-unit id="status.hidden">
 				<source>Disabled</source>
-			</segment>
-		</unit>
+			</trans-unit>
+		</body>
 	</file>
 </xliff>

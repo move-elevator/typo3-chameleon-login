@@ -1,270 +1,167 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0" srcLang="en">
-	<file id="f1">
-		<unit id="season">
-			<segment>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:typo3_chameleon_login/Resources/Private/Language/locallang_db.xlf" product-name="typo3_chameleon_login">
+		<header/>
+		<body>
+			<trans-unit id="season">
 				<source>Login Season</source>
-			</segment>
-		</unit>
-		<unit id="season.title">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.title">
 				<source>Title</source>
-			</segment>
-		</unit>
-		<unit id="season.backgroundType">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.backgroundType">
 				<source>Background type</source>
-			</segment>
-		</unit>
-		<unit id="season.backgroundType.image">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.backgroundType.image">
 				<source>Image</source>
-			</segment>
-		</unit>
-		<unit id="season.backgroundType.gradient">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.backgroundType.gradient">
 				<source>Animated gradient</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor1">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor1">
 				<source>Gradient color 1</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor2">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor2">
 				<source>Gradient color 2</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor3">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor3">
 				<source>Gradient color 3 (optional)</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor4">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor4">
 				<source>Gradient color 4 (optional)</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientSpeed">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientSpeed">
 				<source>Animation speed</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientSpeed.slow">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientSpeed.slow">
 				<source>Slow</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientSpeed.medium">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientSpeed.medium">
 				<source>Medium</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientSpeed.fast">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientSpeed.fast">
 				<source>Fast</source>
-			</segment>
-		</unit>
-		<unit id="season.image">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.image">
 				<source>Background image</source>
-			</segment>
-		</unit>
-		<unit id="season.image.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.image.description">
 				<source>AVIF or WebP. With several images, a random one is shown on each visit of the login screen.</source>
-			</segment>
-		</unit>
-		<unit id="season.validFrom">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.validFrom">
 				<source>Valid from</source>
-			</segment>
-		</unit>
-		<unit id="season.validUntil">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.validUntil">
 				<source>Valid until</source>
-			</segment>
-		</unit>
-		<unit id="season.recurring">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.recurring">
 				<source>Recurring every year</source>
-			</segment>
-		</unit>
-		<unit id="season.recurring.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.recurring.description">
 				<source>Only month and day are evaluated, the year is ignored.</source>
-			</segment>
-		</unit>
-		<unit id="season.priority">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.priority">
 				<source>Priority (higher overrides lower)</source>
-			</segment>
-		</unit>
-		<unit id="season.backgroundColor">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.backgroundColor">
 				<source>Background color</source>
-			</segment>
-		</unit>
-		<unit id="season.backgroundColor.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.backgroundColor.description">
 				<source>Shown behind the image when the image is smaller than the viewport.</source>
-			</segment>
-		</unit>
-		<unit id="season.effect">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect">
 				<source>Effect</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.description">
 				<source>Animated effect on top of the background. Not shown to users who prefer reduced motion.</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.none">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.none">
 				<source>None</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.snow">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.snow">
 				<source>Snowfall</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.leaves">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.leaves">
 				<source>Falling leaves</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.blossoms">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.blossoms">
 				<source>Cherry blossoms</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.confetti">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.confetti">
 				<source>Confetti</source>
-			</segment>
-		</unit>
-		<unit id="season.effect.hearts">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.effect.hearts">
 				<source>Rising hearts</source>
-			</segment>
-		</unit>
-		<unit id="season.logo">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.logo">
 				<source>Login logo</source>
-			</segment>
-		</unit>
-		<unit id="season.logo.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.logo.description">
 				<source>SVG, AVIF or WebP. Replaces the logo above the login form while this season is active.</source>
-			</segment>
-		</unit>
-		<unit id="season.logoAlt">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.logoAlt">
 				<source>Alternative text of the logo</source>
-			</segment>
-		</unit>
-		<unit id="season.highlightColor">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.highlightColor">
 				<source>Highlight color</source>
-			</segment>
-		</unit>
-		<unit id="season.highlightColor.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.highlightColor.description">
 				<source>Color of the login button and the accent line, e.g. red for Christmas.</source>
-			</segment>
-		</unit>
-		<unit id="season.footnote">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.footnote">
 				<source>Footnote</source>
-			</segment>
-		</unit>
-		<unit id="season.footnote.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.footnote.description">
 				<source>Short text below the login form, e.g. a seasonal greeting.</source>
-			</segment>
-		</unit>
-		<unit id="season.hidden">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.hidden">
 				<source>Disabled</source>
-			</segment>
-		</unit>
-		<unit id="tab.general">
-			<segment>
+			</trans-unit>
+			<trans-unit id="tab.general">
 				<source>General</source>
-			</segment>
-		</unit>
-		<unit id="tab.appearance">
-			<segment>
+			</trans-unit>
+			<trans-unit id="tab.appearance">
 				<source>Appearance</source>
-			</segment>
-		</unit>
-		<unit id="tab.branding">
-			<segment>
+			</trans-unit>
+			<trans-unit id="tab.branding">
 				<source>Branding</source>
-			</segment>
-		</unit>
-		<unit id="tab.period">
-			<segment>
+			</trans-unit>
+			<trans-unit id="tab.period">
 				<source>Period</source>
-			</segment>
-		</unit>
-		<unit id="tab.access">
-			<segment>
+			</trans-unit>
+			<trans-unit id="tab.access">
 				<source>Access</source>
-			</segment>
-		</unit>
-		<unit id="season.imageDark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.imageDark">
 				<source>Background image (dark mode)</source>
-			</segment>
-		</unit>
-		<unit id="season.imageDark.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.imageDark.description">
 				<source>AVIF or WebP. Shown instead of the regular image if the browser prefers a dark color scheme. With several images, a random one is shown.</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor1Dark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor1Dark">
 				<source>Gradient color 1 (dark mode)</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor2Dark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor2Dark">
 				<source>Gradient color 2 (dark mode)</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor3Dark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor3Dark">
 				<source>Gradient color 3 (dark mode, optional)</source>
-			</segment>
-		</unit>
-		<unit id="season.gradientColor4Dark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.gradientColor4Dark">
 				<source>Gradient color 4 (dark mode, optional)</source>
-			</segment>
-		</unit>
-		<unit id="season.backgroundColorDark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.backgroundColorDark">
 				<source>Background color (dark mode)</source>
-			</segment>
-		</unit>
-		<unit id="season.highlightColorDark">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.highlightColorDark">
 				<source>Highlight color (dark mode)</source>
-			</segment>
-		</unit>
-		<unit id="season.image.focusArea">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.image.focusArea">
 				<source>Focus area</source>
-			</segment>
-		</unit>
-		<unit id="season.image.focusArea.description">
-			<segment>
+			</trans-unit>
+			<trans-unit id="season.image.focusArea.description">
 				<source>Mark the important part of the image, e.g. text or a logo. It stays in view on small screens. Only the focus area is used, the image is not cropped.</source>
-			</segment>
-		</unit>
+			</trans-unit>
+		</body>
 	</file>
 </xliff>
