@@ -5,15 +5,18 @@ declare(strict_types=1);
 namespace MoveElevator\Typo3ChameleonLogin\Upgrades;
 
 use MoveElevator\Typo3ChameleonLogin\Season\SeasonRepository;
-use TYPO3\CMS\Core\Attribute\UpgradeWizard;
 use TYPO3\CMS\Core\Database\ConnectionPool;
-use TYPO3\CMS\Core\Upgrades\{DatabaseUpdatedPrerequisite, UpgradeWizardInterface};
 
-#[UpgradeWizard('typo3ChameleonLogin_seasonRootLevelMigration')]
-final readonly class SeasonRootLevelMigration implements UpgradeWizardInterface
+/**
+ * The wizard interface and its prerequisites moved from EXT:install to EXT:core in TYPO3 v14,
+ * so the logic is shared by one implementation per supported version.
+ */
+trait SeasonRootLevelMigrationTrait
 {
+    public const string IDENTIFIER = 'typo3ChameleonLogin_seasonRootLevelMigration';
+
     public function __construct(
-        private ConnectionPool $connectionPool,
+        private readonly ConnectionPool $connectionPool,
     ) {}
 
     public function getTitle(): string
@@ -46,11 +49,6 @@ final readonly class SeasonRootLevelMigration implements UpgradeWizardInterface
         $this->moveToRootLevel('sys_file_reference', SeasonRepository::TABLE);
 
         return true;
-    }
-
-    public function getPrerequisites(): array
-    {
-        return [DatabaseUpdatedPrerequisite::class];
     }
 
     private function moveToRootLevel(string $table, ?string $foreignTable = null): void

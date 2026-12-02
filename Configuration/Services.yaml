@@ -6,3 +6,11 @@ services:
 
   MoveElevator\Typo3ChameleonLogin\:
     resource: '../Classes/*'
+    # Registered in Services.php instead: only the implementation matching the
+    # running TYPO3 version can be reflected, the other one references core
+    # classes that version does not ship.
+    exclude:
+      - '../Classes/Resource/Typo3V13'
+      - '../Classes/Resource/Typo3V14'
+      - '../Classes/Upgrades/Typo3V13'
+      - '../Classes/Upgrades/Typo3V14'
