@@ -13,6 +13,7 @@ use TYPO3\CMS\Backend\Template\Components\Buttons\LinkButton;
 use TYPO3\CMS\Backend\Template\{ModuleTemplate, ModuleTemplateFactory};
 use TYPO3\CMS\Core\Imaging\{IconFactory, IconSize};
 use TYPO3\CMS\Core\Localization\LanguageService;
+use TYPO3\CMS\Core\Type\ContextualFeedbackSeverity;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
 
 use function array_map;
@@ -40,6 +41,8 @@ final readonly class SeasonModuleController
 
         return $view->assignMultiple([
             'table' => SeasonRepository::TABLE,
+            // TYPO3 v13 registers the infobox state as int, v14 accepts the enum as well.
+            'infoboxState' => ContextualFeedbackSeverity::INFO->value,
             'seasons' => array_map(
                 static fn (array $season): array => [...$season, 'status' => $statuses[(int) $season['uid']]->value],
                 $seasons,
