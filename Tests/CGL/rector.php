@@ -12,6 +12,7 @@ use Ssch\TYPO3Rector\CodeQuality\General\{ConvertImplicitVariablesToExplicitGlob
     GeneralUtilityMakeInstanceToConstructorPropertyRector};
 use Ssch\TYPO3Rector\Configuration\Typo3Option;
 use Ssch\TYPO3Rector\Set\{Typo3LevelSetList, Typo3SetList};
+use Ssch\TYPO3Rector\TYPO314\v0\MigrateLabelReferenceToDomainSyntaxRector;
 
 $rootPath = \dirname(__DIR__, 2);
 
@@ -46,6 +47,8 @@ return RectorConfig::configure()
         // They are only registered when running on v13, see Configuration/Services.php.
         $rootPath.'/Classes/Resource/Typo3V13',
         $rootPath.'/Classes/Upgrades/Typo3V13',
+        // TYPO3 v13 only resolves labels by their `LLL:EXT:` path, not by the v14 domain syntax.
+        MigrateLabelReferenceToDomainSyntaxRector::class,
         // `#[\Override]` may only target properties as of PHP 8.5, while this
         // package still supports 8.4 — there the attribute is a fatal error.
         // Drop this entry once the PHP requirement moves past 8.4.
