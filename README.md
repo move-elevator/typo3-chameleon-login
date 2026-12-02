@@ -17,6 +17,7 @@ This extension changes the background image of the TYPO3 backend login with the 
 
 - Season records with title, image, period, optional background color and priority
 - Several images per season, a random one is shown on each visit of the login screen
+- Optional "Fill the screen" mode that scales background images to cover the whole screen
 - Animated color gradient as an alternative to the background image
 - Seasonal branding: login logo, highlight color and footnote, e.g. a red button and "Happy holidays" at Christmas
 - Dark mode variants of background images, background color, gradient colors and highlight color
@@ -51,7 +52,7 @@ vendor/bin/typo3 cache:flush
 
 1. Open the module "Site → Login seasons" and create a season.
 2. Required fields: title, valid from, valid until and either an image or at least two gradient colors. Background images must be AVIF or WebP, logos SVG, AVIF or WebP. The extension delivers the original file, so only compressed modern formats are accepted.
-3. Optional fields: background color, effect, logo, highlight color, footnote, dark mode variants, yearly recurring, priority, disabled.
+3. Optional fields: fill the screen, background color, effect, logo, highlight color, footnote, dark mode variants, yearly recurring, priority, disabled.
 
 The module lists all seasons by priority and shows which one is currently active on the login screen, which ones are overridden by a season with a higher priority, and which ones are upcoming, expired or disabled.
 
@@ -87,6 +88,7 @@ On the login, password reset and MFA screens, the extension merges the active se
 | `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['backend']['loginLogo']` and `['loginLogoAlt']` | Public URL and alternative text of the active season's logo |
 | `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['backend']['loginHighlightColor']` | Highlight color of the active season (hex) |
 | `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['backend']['loginFootnote']` | Footnote of the active season |
+| `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['typo3_chameleon_login']['loginBackgroundCover']` | `true` if the images of the active season should cover the whole screen (`background-size: cover`) |
 | `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['typo3_chameleon_login']['loginBackgroundColor']` | Background color of the active season (hex), rendered as CSS custom property `--chameleon-login-bg-color` |
 | `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['typo3_chameleon_login']['loginBackgroundGradient']` | Gradient colors (hex) of the active season, if it uses the background type "Animated gradient" |
 | `$GLOBALS['TYPO3_CONF_VARS']['EXTENSIONS']['typo3_chameleon_login']['loginBackgroundGradientSpeed']` | Gradient animation speed: `slow`, `medium` or `fast` |
@@ -113,7 +115,7 @@ Instead of an image, a season can use the background type "Animated gradient" wi
 
 ### Image focus area
 
-Background images fill the height of the screen. On narrow screens, parts of the image are cut off on the sides. To keep text or a logo in the image visible, open the image editor of a background image and move the focus area onto it. The login screen then positions the image so that the focus area stays in view.
+Background images fill the height of the screen. On narrow screens, parts of the image are cut off on the sides, on wide screens the background color shows next to the image. With the option "Fill the screen", the image covers the whole screen instead, so parts of it may also be cut off at the top and bottom. To keep text or a logo in the image visible, open the image editor of a background image and move the focus area onto it. The login screen then positions the image so that the focus area stays in view.
 
 Only the focus area is used: the extension delivers the original file, so a crop in the image editor has no effect. Without a focus area, the image is centered.
 
