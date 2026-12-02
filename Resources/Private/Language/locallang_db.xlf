@@ -42,6 +42,12 @@
 			<trans-unit id="season.gradientSpeed.fast">
 				<source>Fast</source>
 			</trans-unit>
+			<trans-unit id="season.backgroundCover">
+				<source>Fill the screen</source>
+			</trans-unit>
+			<trans-unit id="season.backgroundCover.description">
+				<source>Scales the image so that it covers the whole screen. Parts of the image may be cut off at the top and bottom or on the sides, the focus area stays in view. Without this option, the image fills the height of the screen.</source>
+			</trans-unit>
 			<trans-unit id="season.image">
 				<source>Background image</source>
 			</trans-unit>

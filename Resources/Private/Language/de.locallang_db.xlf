@@ -55,6 +55,14 @@
 				<source>Fast</source>
 				<target>Schnell</target>
 			</trans-unit>
+			<trans-unit id="season.backgroundCover">
+				<source>Fill the screen</source>
+				<target>Bildschirm füllen</target>
+			</trans-unit>
+			<trans-unit id="season.backgroundCover.description">
+				<source>Scales the image so that it covers the whole screen. Parts of the image may be cut off at the top and bottom or on the sides, the focus area stays in view. Without this option, the image fills the height of the screen.</source>
+				<target>Skaliert das Bild so, dass es den ganzen Bildschirm bedeckt. Dabei können oben und unten oder an den Seiten Teile des Bildes abgeschnitten werden, der Fokusbereich bleibt sichtbar. Ohne diese Option füllt das Bild die Höhe des Bildschirms.</target>
+			</trans-unit>
 			<trans-unit id="season.image">
 				<source>Background image</source>
 				<target>Hintergrundbild</target>

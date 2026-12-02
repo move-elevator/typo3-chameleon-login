@@ -57,6 +57,9 @@ final readonly class SeasonConfiguration
             if ([] !== $darkImages) {
                 $extension['loginBackgroundImagesDark'] = $darkImages;
             }
+            if ((bool) ($season['background_cover'] ?? false)) {
+                $extension['loginBackgroundCover'] = true;
+            }
         }
         $backgroundColor = (string) ($season['background_color'] ?? '');
         if ('' !== $backgroundColor) {
