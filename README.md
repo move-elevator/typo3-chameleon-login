@@ -4,7 +4,7 @@
 
 # TYPO3 extension `typo3_chameleon_login`
 
-![TYPO3](https://img.shields.io/badge/TYPO3-14.3-orange.svg)
+![TYPO3](https://img.shields.io/badge/TYPO3-13.4%20%7C%2014.3-orange.svg)
 [![CGL](https://img.shields.io/github/actions/workflow/status/move-elevator/typo3-chameleon-login/cgl.yml?label=cgl&logo=github)](https://github.com/move-elevator/typo3-chameleon-login/actions/workflows/cgl.yml)
 [![Tests](https://img.shields.io/github/actions/workflow/status/move-elevator/typo3-chameleon-login/tests.yml?label=tests&logo=github)](https://github.com/move-elevator/typo3-chameleon-login/actions/workflows/tests.yml)
 [![License](https://poser.pugx.org/move-elevator/typo3-chameleon-login/license)](LICENSE.md)
@@ -31,7 +31,7 @@ This extension changes the background image of the TYPO3 backend login with the 
 
 ### Requirements
 
-- TYPO3 14.3
+- TYPO3 13.4 or 14.3
 - PHP 8.4+
 
 ### Composer
