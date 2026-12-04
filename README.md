@@ -137,7 +137,7 @@ A season can show an animated effect on the login screen:
 | `confetti` | Colorful confetti, e.g. for New Year |
 | `hearts` | Rising hearts, e.g. for Valentine's Day |
 
-Effects are drawn on a single `<canvas>` behind the login form and only load on the login screen. They respect `prefers-reduced-motion` and pause while the browser tab is hidden.
+Effects are drawn on a single `<canvas>` behind the login form and only load on the login, password reset and MFA screens. They respect `prefers-reduced-motion` and pause while the browser tab is hidden.
 
 ## 🧑‍💻 Contributing
 
