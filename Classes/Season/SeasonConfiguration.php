@@ -48,17 +48,9 @@ final readonly class SeasonConfiguration
         if (($season['background_type'] ?? '') === 'gradient') {
             $extension = $this->resolveGradient($season);
         } else {
-            $images = $this->resolveImages((int) $season['uid'], 'image');
-            if ([] !== $images) {
-                $backend['loginBackgroundImage'] = $images[0]['url'];
-                $extension['loginBackgroundImages'] = $images;
-            }
-            $darkImages = $this->resolveImages((int) $season['uid'], 'image_dark');
-            if ([] !== $darkImages) {
-                $extension['loginBackgroundImagesDark'] = $darkImages;
-            }
-            if ((bool) ($season['background_cover'] ?? false)) {
-                $extension['loginBackgroundCover'] = true;
+            $extension = $this->resolveImageBackground($season);
+            if (isset($extension['loginBackgroundImages'])) {
+                $backend['loginBackgroundImage'] = $extension['loginBackgroundImages'][0]['url'];
             }
         }
         $backgroundColor = (string) ($season['background_color'] ?? '');
@@ -89,6 +81,33 @@ final readonly class SeasonConfiguration
         }
 
         return null;
+    }
+
+    /**
+     * @param array<string, mixed> $season
+     *
+     * @return array{
+     *     loginBackgroundImages?: non-empty-list<array{url: string, position: string}>,
+     *     loginBackgroundImagesDark?: non-empty-list<array{url: string, position: string}>,
+     *     loginBackgroundCover?: true,
+     * }
+     */
+    private function resolveImageBackground(array $season): array
+    {
+        $background = [];
+        $images = $this->resolveImages((int) $season['uid'], 'image');
+        if ([] !== $images) {
+            $background['loginBackgroundImages'] = $images;
+        }
+        $darkImages = $this->resolveImages((int) $season['uid'], 'image_dark');
+        if ([] !== $darkImages) {
+            $background['loginBackgroundImagesDark'] = $darkImages;
+        }
+        if ((bool) ($season['background_cover'] ?? false)) {
+            $background['loginBackgroundCover'] = true;
+        }
+
+        return $background;
     }
 
     /**
